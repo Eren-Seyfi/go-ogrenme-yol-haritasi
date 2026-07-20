@@ -17,7 +17,6 @@ Sıfırdan ileri seviyeye, Türkçe ve kapsamlı bir Go (Golang) öğrenme rehbe
 |-------|----------|
 | `index.html` | Yayınlanmaya hazır web sitesi (tek dosya, her şey içinde) |
 | `go-ogrenme-yol-haritasi.md` | Kaynak markdown (GitHub bunu da güzel gösterir) |
-| `build_site.py` | Markdown'ı `index.html`'e dönüştüren script |
 
 ## GitHub Pages'te Yayınlama
 
